@@ -70,6 +70,10 @@ To edit more/older commits:
 * `git crypt status -e` - list encrypted files
 * `git crypt unlock` - unlock encrypted files
 
+== Password
+
+* `git config credential.helper store` - store login credentials (including PATs)
+
 === Adding new collaborator
 
 * `gpg --armor --export DBD9D3A4D99067D0CE19663B1C013860708AA44E` - export public gpg key
