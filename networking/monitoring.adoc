@@ -1,6 +1,14 @@
-= Traffic monitoring
+= Network monitoring
+
+== Traffic monitoring
 
 * `nethogs -a` - monitor all interfaces
 * `nethogs eth0` - monitor only `eth0` interface
 
 * `ss -tinp state established` - list all established connection (`ss` is usually installed on all machines)
+
+
+== Connection monitoring
+
+* `mtr` - network diagrnostic combining `ping` and `traceroute`, e.g. `mtr -n 8.8.8.8` to traceroute to Google DNS servers.
+* while running, press `d` for better graphical representation
