@@ -14,6 +14,11 @@
 * `nano ~/.config/akonadi/akonadiserverrc`
 * `StartServer=false`
 
+== Disable Akonadi indexing agent
+
+* `cp /usr/share/akonadi/agents/akonadiindexingagent.desktop ~/.local/share/akonadi/agents/`
+* remove `Autostart` from line `X-Akonadi-Capabilities=Unique,Autostart` in `~/.local/share/akonadi/agents/akonadiindexingagent.desktop`
+
 = Baloo
 
 * `balooctrl disable` - disable Baloo, file search an indexing
